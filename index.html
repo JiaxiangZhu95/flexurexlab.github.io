@@ -58,6 +58,22 @@
     }
   
 .page-section.active { animation: sectionIn .35s ease both; } #home.active { display:flex; padding-bottom:2rem; } @keyframes sectionIn { from {opacity:0} to {opacity:1} } .nav-btn[aria-current="page"] {color:#4338ca; box-shadow:inset 0 -2px #fbbf24;} .site-links {display:flex; position:absolute; top:100%; left:0; width:100%; background:white; opacity:0; visibility:hidden; pointer-events:none; transition:opacity .25s, visibility .25s; max-height:75vh; overflow:auto;} .site-links.open {opacity:1;visibility:visible;pointer-events:auto;} @media(min-width:1280px){.site-links {position:static;width:auto;opacity:1;visibility:visible;pointer-events:auto;background:transparent;overflow:visible;}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto} body,.page-section.active{animation:none;opacity:1} .site-links{transition:none}}
+
+.page-section { display: none !important; opacity: 1; transition: none; }
+.page-section.active { display: block !important; opacity: 1; animation: none; }
+#home.active { display: flex !important; }
+body { opacity: 1; animation: none; }
+
+/* Native fragment navigation: no JavaScript required for page visibility. */
+body {opacity:1; animation:none;}
+.page-section, .page-section.active {display:none !important; opacity:1 !important; animation:none !important; transition:none !important;}
+#home, #home.active {display:flex !important;}
+body:has(.page-section:target) #home:not(:target) {display:none !important;}
+.page-section:target {display:block !important; visibility:visible !important;}
+#home:target {display:flex !important;}
+.page-section {scroll-margin-top:0;}
+.nav-btn {display:block; text-decoration:none;}
+html {scroll-behavior:auto;}
 </style>
 </head>
 <body class="text-gray-800">
@@ -79,13 +95,12 @@
 </button>
 <!-- Nav links -->
 <div class="site-links flex-col xl:flex-row text-center font-semibold" id="nav-links">
-<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="home" type="button">Home</button>
-<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="about" type="button">About</button>
-<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="lab" type="button">Lab</button>
-<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="awards" type="button">Awards</button><button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="publications" type="button">Publications</button>
-
-<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="funding" type="button">Funding</button><button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="people" type="button">People</button><button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="activities" type="button">Activities</button>
-<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="contact" type="button">Contact</button>
+<a class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="home" href="#home">Home</a>
+<a class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="about" href="#about">About</a>
+<a class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="lab" href="#lab">Lab</a>
+<a class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="awards" href="#awards">Awards</a><a class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="publications" href="#publications">Publications</a>
+<a class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="funding" href="#funding">Funding</a><a class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="people" href="#people">People</a><a class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="activities" href="#activities">Activities</a>
+<a class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="contact" href="#contact">Contact</a>
 </div>
 </div>
 </nav>
@@ -271,18 +286,6 @@
 <div class="accent-line"></div>
 <h3 class="text-2xl font-semibold text-indigo-800 mb-4">Journal Papers</h3>
 <ul class="space-y-4 text-left text-gray-700 leading-relaxed">
-
-
-
-
-
-
-
-
-
-
-
-
 <li>
   Li, S., <strong>Zhu, J.</strong>, &amp; Hao, G. (2026).
   Spatial Modeling and Analysis of Generalized Sandwich Design for Compliant Rotational and Translational Joints.
@@ -304,8 +307,6 @@
 <h2 class="text-4xl font-bold text-indigo-900 text-center mb-6">Professional Activities</h2>
 <div class="accent-line mb-8"></div>
 <!-- Current Students -->
-
-
 <!-- Editorial Roles -->
 <h3 class="text-2xl font-semibold text-indigo-800 mb-3">Editorial and Reviewing Roles</h3>
 <ul class="list-disc pl-6 text-gray-700 leading-relaxed mb-8">
@@ -339,18 +340,18 @@
 <footer>© 2026 Jiaxiang Zhu | FlexureX Lab</footer>
 <!-- JAVASCRIPT -->
 <script>
-const menuBtn = document.getElementById('menu-toggle');
-const navLinks = document.getElementById('nav-links');
-const buttons = [...document.querySelectorAll('.nav-btn')];
-const sections = [...document.querySelectorAll('.page-section')];
-function closeMenu(){navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}
-menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
-function showSection(id){if(!sections.some(s=>s.id===id)) id='home';sections.forEach(s=>s.classList.toggle('active',s.id===id));buttons.forEach(b=>{if(b.dataset.target===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});closeMenu();window.scrollTo({top:0,behavior:'instant'});}
-buttons.forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.target;if(location.hash!=='#'+id)location.hash=id;else showSection(id);}));
-window.addEventListener('hashchange',()=>showSection(location.hash.slice(1)));
-window.matchMedia('(min-width:1280px)').addEventListener('change',closeMenu);
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
-showSection(location.hash.slice(1)||'home');
+(function(){
+ const menu=document.getElementById('nav-links');
+ const toggle=document.getElementById('menu-toggle');
+ const links=document.querySelectorAll('.nav-btn');
+ function closeMenu(){menu.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+ function sync(){const id=location.hash.slice(1)||'home';links.forEach(a=>{if(a.dataset.target===id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});closeMenu();window.scrollTo(0,0);}
+ toggle.addEventListener('click',()=>toggle.setAttribute('aria-expanded',String(menu.classList.toggle('open'))));
+ links.forEach(a=>a.addEventListener('click',closeMenu));
+ window.addEventListener('hashchange',sync);
+ window.addEventListener('resize',()=>{if(innerWidth>=1280)closeMenu();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});sync();
+})();
 </script>
 </body>
 </html>
