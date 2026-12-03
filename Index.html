@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dr. Jiaxiang Zhu | FlexureX Lab</title>
+<!-- SEO & Social Metadata -->
+<meta content="Official website of Dr. Jiaxiang Zhu | FlexureX Lab — Compliant Mechanisms, Precision Robotics, and Flexure Design." name="description"/>
+<meta content="Dr. Jiaxiang Zhu | FlexureX Lab" property="og:title"/>
+<meta content="Compliant Mechanisms • Precision Robotics • Flexure Design • Mechanical Metamaterials" property="og:description"/>
+<meta content="logo.png" property="og:image"/>
+<meta content="website" property="og:type"/>
+<link href="logo.png" rel="icon" type="image/png"/>
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Inline Styles -->
+<style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      color: #1f2937;
+      opacity: 0;
+      animation: fadeInLoad 0.8s ease forwards;
+    }
+
+    @keyframes fadeInLoad {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .page-section {
+      display: none;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+    .page-section.active {
+      display: block;
+      opacity: 1;
+    }
+
+    .accent-line {
+      width: 4rem;
+      height: 0.25rem;
+      background-color: #fbbf24;
+      border-radius: 9999px;
+      margin: 0.75rem auto 1rem auto;
+    }
+
+    footer {
+      background-color: #f9fafb;
+      color: #4b5563;
+      text-align: center;
+      padding: 1.5rem;
+      border-top: 1px solid #e5e7eb;
+      margin-top: 3rem;
+    }
+  
+.page-section.active { animation: sectionIn .35s ease both; } #home.active { display:flex; padding-bottom:2rem; } @keyframes sectionIn { from {opacity:0} to {opacity:1} } .nav-btn[aria-current="page"] {color:#4338ca; box-shadow:inset 0 -2px #fbbf24;} .site-links {display:flex; position:absolute; top:100%; left:0; width:100%; background:white; opacity:0; visibility:hidden; pointer-events:none; transition:opacity .25s, visibility .25s; max-height:75vh; overflow:auto;} .site-links.open {opacity:1;visibility:visible;pointer-events:auto;} @media(min-width:1280px){.site-links {position:static;width:auto;opacity:1;visibility:visible;pointer-events:auto;background:transparent;overflow:visible;}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto} body,.page-section.active{animation:none;opacity:1} .site-links{transition:none}}
+</style>
+</head>
+<body class="text-gray-800">
+<!-- NAVBAR -->
+<nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-lg">
+<div class="max-w-screen-2xl mx-auto px-4 py-3 flex justify-between items-center gap-3">
+<!-- Left: Logo + Name -->
+<div class="flex items-center space-x-4">
+<img alt="FlexureX Lab Logo" class="w-auto h-14 md:h-16 object-contain" src="logo.png"/>
+<h1 class="text-base md:text-xl font-extrabold text-indigo-900 tracking-tight">
+          Dr. Jiaxiang Zhu | FlexureX Lab
+        </h1>
+</div>
+<!-- Mobile menu button -->
+<button aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation" class="xl:hidden text-indigo-900" id="menu-toggle" type="button">
+<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<!-- Nav links -->
+<div class="site-links flex-col xl:flex-row text-center font-semibold" id="nav-links">
+<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="home" type="button">Home</button>
+<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="about" type="button">About</button>
+<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="lab" type="button">Lab</button>
+<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="awards" type="button">Awards</button><button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="publications" type="button">Publications</button>
+
+<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="funding" type="button">Funding</button><button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="people" type="button">People</button><button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="activities" type="button">Activities</button>
+<button class="nav-btn px-3 py-3 xl:py-2 text-indigo-900 hover:text-amber-600" data-target="contact" type="button">Contact</button>
+</div>
+</div>
+</nav>
+<!-- HERO / HOME SECTION -->
+<section class="page-section active min-h-screen flex flex-col justify-center items-center text-center pt-28 bg-indigo-950 text-white px-4" id="home">
+<!-- Centered Portrait -->
+<div class="flex justify-center w-full mb-6">
+<img alt="Dr. Jiaxiang Zhu Portrait" class="w-56 h-56 md:w-64 md:h-64 rounded-full object-cover border-4 border-amber-400 shadow-2xl" src="portrait.jpg"/>
+</div>
+<!-- Name -->
+<h1 class="text-4xl md:text-6xl font-extrabold mb-4">Dr. Jiaxiang Zhu, FHEA</h1>
+<!-- Full Affiliation -->
+<div class="text-lg md:text-xl text-gray-200 leading-relaxed mb-6">
+<p>Lecturer in Mechanical Engineering</p>
+<p>Department of Mechatronics, Biomedical and Design Engineering</p>
+<p>School of Engineering and Innovation</p>
+<p>College of Engineering and Physical Sciences</p>
+<p><strong>Aston University</strong>, Birmingham, United Kingdom</p>
+</div>
+<!-- Research Focus / Keywords -->
+<p class="text-base md:text-lg font-medium tracking-wide text-amber-400">
+    Compliant Mechanisms • Precision Robotics • Flexure Design • Mechanical Metamaterials
+  </p>
+<div class="w-full max-w-4xl mx-auto mt-12 mb-12 text-left"><h2 class="text-2xl font-bold text-amber-400 mb-4">Latest News</h2><div class="grid sm:grid-cols-2 gap-4"><article class="rounded-xl bg-white/10 p-5"><p class="text-amber-300 text-sm mb-2">November 2026</p><h3 class="font-semibold mb-2">Journal paper accepted</h3><p class="text-gray-200 text-sm">New work on distributed-compliance planar parallel manipulators accepted by Journal of Mechanisms and Robotics.</p></article><article class="rounded-xl bg-white/10 p-5"><p class="text-amber-300 text-sm mb-2">October 2026</p><h3 class="font-semibold mb-2">New publication in Mechanism and Machine Theory</h3><p class="text-gray-200 text-sm">Generalized polygon-based crossing pivots for regulating performance.</p></article><article class="rounded-xl bg-white/10 p-5"><p class="text-amber-300 text-sm mb-2">2026</p><h3 class="font-semibold mb-2">Research funding awarded</h3><p class="text-gray-200 text-sm">£5,000 Research Output Quality Improvement Fund to support experimental research.</p></article><article class="rounded-xl bg-white/10 p-5"><p class="text-amber-300 text-sm mb-2">March 2026</p><h3 class="font-semibold mb-2">Higher Education Academy Fellowship</h3><p class="text-gray-200 text-sm">Awarded Fellowship of the Higher Education Academy (FHEA).</p></article></div></div></section>
+<!-- ABOUT SECTION -->
+<section class="page-section pt-32 pb-16 max-w-5xl mx-auto px-6" id="about">
+<h2 class="text-4xl font-bold text-indigo-900 text-center mb-4">About</h2>
+<div class="accent-line"></div>
+<p class="text-lg mb-4">
+      Dr. Jiaxiang Zhu is a Lecturer in Mechanical Engineering at Aston University, UK. His research specializes in the design, nonlinear analysis, and experimental validation of compliant mechanisms that enable precise motion for high-precision applications such as nano-positioning systems, surgical tools, and precision robotics.
+    </p>
+<p class="text-lg mb-4">
+      He obtained his Ph.D. from the University College Cork under the supervision of Prof. Guangbo Hao, focusing on modeling, fabrication, and optimization of flexure-based mechanisms. His academic vision emphasizes bridging analytical modeling with real-world engineering design.
+    </p>
+<p class="text-lg">
+      His research interests include nonlinear compliant structures, high-precision actuation, robotic manipulation, and compliant design for biomedical and nano-engineering systems.
+    </p>
+<h3 class="text-2xl font-semibold text-indigo-800 mt-10 mb-4">Academic Background</h3><ul class="space-y-3 text-lg"><li><strong>2026:</strong> Fellow of the Higher Education Academy (FHEA).</li><li><strong>2025–present:</strong> Lecturer in Mechanical Engineering, Aston University.</li><li><strong>2019–2025:</strong> PhD in Mechanical Engineering, University College Cork.</li><li><strong>2018–2019:</strong> MSc in Mechanical Engineering, University College Cork (First Class Honours, ranked first).</li><li><strong>2015–2016:</strong> Academic exchange, National Changhua University of Education, Taiwan.</li></ul></section>
+<!-- LAB SECTION -->
+<section class="page-section pt-32 pb-16 max-w-6xl mx-auto px-6" id="lab">
+<!-- Lab Logo -->
+<img alt="FlexureX Lab Logo" class="w-80 md:w-96 mx-auto mb-6 drop-shadow-lg" decoding="async" loading="lazy" src="logo.png"/>
+<h2 class="text-4xl font-bold text-indigo-900 mb-2 text-center">FlexureX Lab</h2>
+<p class="text-lg italic text-gray-600 text-center mb-8">Ultra-precise motion via flexible structures</p>
+<div class="accent-line mb-10"></div>
+<!-- Shortened, Left-Aligned Introduction -->
+<div class="max-w-4xl mx-auto text-gray-700 text-lg leading-relaxed mb-12 text-left">
+<p class="mb-4">
+      The <strong>FlexureX Lab</strong> at Aston University explores the design and applications of 
+      <em>compliant mechanisms and flexure-based systems</em> for ultra-precision motion control. 
+      By leveraging material flexibility, the lab develops compact, high-accuracy devices for 
+      robotics, metrology, and biomedical engineering.
+    </p>
+<p>
+      Our research combines mechanical design theory, nonlinear analysis, and experimental validation 
+      to advance flexure technology for next-generation mechatronic systems.
+    </p>
+</div>
+<!-- Design Gallery -->
+<div class="mb-12"><h3 class="text-2xl font-semibold text-indigo-800 mb-4">Research Themes</h3><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"><div class="rounded-xl bg-indigo-50 p-5"><h4 class="font-semibold text-indigo-900">Compliant mechanisms</h4><p class="text-sm mt-2">Flexure-based joints, manipulators and motion transmission.</p></div><div class="rounded-xl bg-indigo-50 p-5"><h4 class="font-semibold text-indigo-900">Nonlinear mechanics</h4><p class="text-sm mt-2">Analytical and computational modelling of large deformation.</p></div><div class="rounded-xl bg-indigo-50 p-5"><h4 class="font-semibold text-indigo-900">Programmable compliance</h4><p class="text-sm mt-2">Performance-targeted mechanical metamaterials and adaptive structures.</p></div><div class="rounded-xl bg-indigo-50 p-5"><h4 class="font-semibold text-indigo-900">Precision robotics</h4><p class="text-sm mt-2">High-accuracy motion and robotic manipulation.</p></div><div class="rounded-xl bg-indigo-50 p-5"><h4 class="font-semibold text-indigo-900">Biomedical applications</h4><p class="text-sm mt-2">Compliant mechanisms for surgical and biomedical systems.</p></div><div class="rounded-xl bg-indigo-50 p-5"><h4 class="font-semibold text-indigo-900">Experimental mechanics</h4><p class="text-sm mt-2">Prototype fabrication and performance characterisation.</p></div></div><h3 class="text-2xl font-semibold text-indigo-800 mt-8 mb-3">Research Facilities</h3><p class="text-gray-700">Experimental capabilities under development include precision force–displacement measurement, additive manufacturing, and computational modelling for compliant mechanisms.</p></div><div class="text-center mb-12">
+<h3 class="text-4xl font-extrabold text-indigo-900 tracking-tight mb-3">Design Gallery</h3>
+<div class="accent-line mb-4"></div>
+<p class="text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">
+      Representative compliant mechanism designs and experimental prototypes developed during 
+      my PhD research under the supervision of 
+      <span class="font-medium text-indigo-800">Prof. Guangbo Hao</span>, 
+      in collaboration with 
+      <a class="font-semibold text-indigo-800 hover:underline" href="https://sites.google.com/site/doctorghao/members" rel="noopener noreferrer" target="_blank">CoMAR</a>.
+    </p>
+</div>
+<!-- Full Design Gallery -->
+<div class="text-left">
+<!-- Compliant Gripper -->
+<div class="mb-12">
+<h4 class="text-2xl font-semibold text-indigo-800 mb-3">Compliant Gripper</h4>
+<p class="text-gray-600 mb-4 italic">Compliant gripper with parallel gripping (2020)</p>
+<div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+<img alt="Compliant Gripper Prototype" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="gripper1.jpg"/>
+<img alt="Compliant Gripper CAD" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="gripper2.gif"/>
+<img alt="Compliant Gripper Simulation" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="gripper3.jpg"/>
+<img alt="Compliant Gripper Operation" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="gripper4.gif"/>
+</div>
+</div>
+<!-- XY Compliant Parallel Manipulator -->
+<div class="mb-12">
+<h4 class="text-2xl font-semibold text-indigo-800 mb-3">XY Compliant Parallel Manipulator</h4>
+<p class="text-gray-600 mb-4 italic">Compact mirror-symmetrical XY compliant stage minimizing parasitic motion (2022)</p>
+<div class="grid sm:grid-cols-2 gap-4">
+<img alt="XY Manipulator Motion 1" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="xy1.gif"/>
+<img alt="XY Manipulator Motion 2" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="xy2.gif"/>
+</div>
+</div>
+<!-- Bistable Mechanisms -->
+<div class="mb-12">
+<h4 class="text-2xl font-semibold text-indigo-800 mb-3">Bistable Mechanisms</h4>
+<p class="text-gray-600 mb-4 italic">Nonlinear bistable compliant structures with controlled energy profiles (2023)</p>
+<div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+<img alt="Bistable Mechanism 1" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="bistable1.gif"/>
+<img alt="Bistable Mechanism 2" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="bistable2.gif"/>
+<img alt="Bistable Mechanism 3" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="bistable3.gif"/>
+<img alt="Bistable Mechanism 4" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="bistable4.gif"/>
+</div>
+</div>
+<!-- Compliant Amplifier -->
+<div class="mb-12">
+<h4 class="text-2xl font-semibold text-indigo-800 mb-3">Compliant Amplifier with Constant Amplification Ratio</h4>
+<p class="text-gray-600 mb-4 italic">Over-constraint-based compliant amplifier maintaining nearly constant amplification (2023)</p>
+<div class="flex justify-center">
+<img alt="Compliant Amplifier" class="rounded-lg shadow-md hover:shadow-xl transition max-w-md w-full" decoding="async" loading="lazy" src="amplifier1.gif"/>
+</div>
+</div>
+<!-- Spherical Joint -->
+<div class="mb-12">
+<h4 class="text-2xl font-semibold text-indigo-800 mb-3">Spherical Joint</h4>
+<p class="text-gray-600 mb-4 italic">Single-translation constraint-based compliant spherical joint (2024)</p>
+<div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+<img alt="Spherical Joint 1" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="spherical1.gif"/>
+<img alt="Spherical Joint 2" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="spherical2.gif"/>
+<img alt="Spherical Joint 3" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="spherical3.gif"/>
+<img alt="Spherical Joint 4" class="rounded-lg shadow-md hover:shadow-xl transition" decoding="async" loading="lazy" src="spherical4.gif"/>
+</div>
+</div>
+<!-- Minimally Invasive Surgery Applications -->
+<div class="mb-12">
+<h4 class="text-2xl font-semibold text-indigo-800 mb-3">
+    Minimally Invasive Surgery Applications
+  </h4>
+<p class="text-gray-600 mb-4 italic">
+    Compliant and flexure-based mechanisms for minimally invasive surgical systems, precision manipulation, and biomedical applications.
+  </p>
+<div class="flex justify-center">
+<img alt="Minimally Invasive Surgery Mechanism" class="rounded-lg shadow-md hover:shadow-xl transition max-w-md w-full" decoding="async" loading="lazy" src="mis1.gif"/>
+</div>
+</div>
+<p class="text-sm text-gray-500 mt-10 text-right italic">
+    Designs and animations were generated during my PhD research under the supervision of Prof. Guangbo Hao.
+  </p>
+</div>
+</section>
+<!-- Awards -->
+<section class="page-section pt-32 pb-16 max-w-6xl mx-auto px-6" id="awards">
+<h2 class="text-4xl font-bold text-indigo-900 text-center mb-6">Awards &amp; Honors</h2>
+<div class="accent-line"></div>
+<article class="rounded-xl border border-gray-200 p-6 mb-5 shadow-sm"><h3 class="text-xl font-semibold text-indigo-800 mb-2">Fellow of the Higher Education Academy (FHEA)</h3><p>Professional recognition in higher education teaching and learning, March 2026.</p></article><article class="rounded-xl border border-gray-200 p-6 mb-5 shadow-sm"><h3 class="text-xl font-semibold text-indigo-800 mb-2">ASME Student Mechanism &amp; Robot Design Competition — Finalist</h3><p>2024</p></article><div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition">
+<img alt="ASME Compliant Mechanisms Award" class="w-full h-48 object-cover" decoding="async" loading="lazy" src="award1.jpg"/>
+<div class="p-4 text-center">
+<p class="font-semibold text-indigo-800">ASME Compliant Mechanisms Award</p>
+<p class="text-gray-600 text-sm">American Society of Mechanical Engineers</p>
+<p class="text-gray-500 text-xs italic">2022</p>
+</div>
+</div>
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition">
+<img alt="Publication of the Year Award" class="w-full h-48 object-cover" decoding="async" loading="lazy" src="award2.jpg"/>
+<div class="p-4 text-center">
+<p class="font-semibold text-indigo-800">Publication of the Year Award</p>
+<p class="text-gray-600 text-sm">School of Engineering &amp; Architecture, UCC</p>
+<p class="text-gray-500 text-xs italic">2023</p>
+</div>
+</div>
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition">
+<img alt="Best Research Image" class="w-full h-48 object-cover" decoding="async" loading="lazy" src="award3.jpg"/>
+<div class="p-4 text-center">
+<p class="font-semibold text-indigo-800">Best Research Image — Second Prize</p>
+<p class="text-gray-600 text-sm">School of Engineering &amp; Architecture, UCC</p>
+<p class="text-gray-500 text-xs italic">2021</p>
+</div>
+</div>
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition">
+<img alt="2xStudent Mechanism &amp; Robot Design Competition" class="w-full h-48 object-cover" decoding="async" loading="lazy" src="award4.jpg"/>
+<div class="p-4 text-center">
+<p class="font-semibold text-indigo-800">ASME Student Mechanism &amp; Robot Design Competition</p>
+<p class="text-gray-600 text-sm">ASME IDETC Conference – 2nd Place</p>
+<p class="text-gray-500 text-xs italic">2021 / 2022</p>
+</div>
+</div>
+</div>
+<p class="text-sm text-gray-500 mt-8 text-right italic">Selected awards and professional recognition, 2021–2026.</p>
+</section>
+<!-- publication -->
+<section class="page-section pt-32 pb-16 max-w-5xl mx-auto px-6" id="publications">
+<h2 class="text-4xl font-bold text-indigo-900 text-center mb-6">Publications</h2>
+<div class="accent-line"></div>
+<h3 class="text-2xl font-semibold text-indigo-800 mb-4">Journal Papers</h3>
+<ul class="space-y-4 text-left text-gray-700 leading-relaxed">
+
+
+
+
+
+
+
+
+
+
+
+
+<li>
+  Li, S., <strong>Zhu, J.</strong>, &amp; Hao, G. (2026).
+  Spatial Modeling and Analysis of Generalized Sandwich Design for Compliant Rotational and Translational Joints.
+  <em>International Journal of Mechanical Sciences</em>, 111698. <a class="text-indigo-700 hover:underline" href="https://doi.org/10.1016/j.ijmecsci.2026.111698" rel="noopener noreferrer" target="_blank"> DOI </a>
+</li><li>Li, S., <strong>Zhu, J.</strong>, &amp; Hao, G. (2026). Design and spatial analysis of a generalized polygon-based crossing pivot for regulating performance. <em>Mechanism and Machine Theory</em>, 231, 106633. <a class="text-indigo-700 hover:underline" href="https://doi.org/10.1016/j.mechmachtheory.2026.106633" rel="noopener noreferrer" target="_blank">DOI</a></li><li><strong>Zhu, J.</strong>, Li, S., &amp; Hao, G. (2025). Nonlinear design of a general single-translation constraint and the resulting general spherical joint. <em>Journal of Mechanical Design</em>. <a class="text-indigo-700 hover:underline" href="https://doi.org/10.1115/1.4068101" rel="noopener noreferrer" target="_blank">DOI</a></li><li><strong>Zhu, J.</strong>, &amp; Hao, G. (2024). Modelling of a general lumped-compliance beam for compliant mechanisms. <em>International Journal of Mechanical Sciences</em>, 263, 108779. <a class="text-indigo-700 hover:underline" href="https://doi.org/10.1016/j.ijmecsci.2023.108779" rel="noopener noreferrer" target="_blank">DOI</a></li><li>Liu, T., Hao, G., <strong>Zhu, J.</strong>, Kuresangsai, P., Abdelaziz, S., &amp; Wehrle, E. (2024). Modeling compliant bistable mechanisms: An energy method based on the high-order smooth curvature model. <em>International Journal of Mechanical Sciences</em>, 275, 109315.</li><li>Hao, G., He, X., <strong>Zhu, J.</strong>, &amp; Li, H. (2024). Design and Analysis of Leaf Beam Single-Translation Constraint Compliant Modules and the Resulting Spherical Joints. <em>Journal of Mechanical Design</em>, 146(8), 083301.</li><li><strong>Zhu, J.</strong>, Hao, G., Liu, T., &amp; Li, H. (2023). Design of an over-constraint-based nearly-constant amplification ratio compliant mechanism. <em>Mechanism and Machine Theory</em>, 186, 105347. <a class="text-indigo-700 hover:underline" href="https://doi.org/10.1016/j.mechmachtheory.2023.105347" rel="noopener noreferrer" target="_blank">DOI</a></li><li>Li, K., He, X., Lv, L., <strong>Zhu, J.</strong>, Hao, G., Li, H., &amp; Song, X. (2023). A single-fidelity surrogate modeling method based on nonlinearity integrated multi-fidelity surrogate. <em>Journal of Mechanical Design</em>, 145(9).</li><li><strong>Zhu, J.</strong>, Hao, G., Li, S., &amp; Kong, X. (2022). A compact mirror-symmetrical XY compliant parallel manipulator for minimizing parasitic rotations. <em>Journal of Mechanical Design</em>, 144(7), 073303. <a class="text-indigo-700 hover:underline" href="https://doi.org/10.1115/1.4053818" rel="noopener noreferrer" target="_blank">DOI</a></li><li>Li, S., Hao, G., Chen, Y., <strong>Zhu, J.</strong>, &amp; Berselli, G. (2022). Nonlinear analysis of a class of inversion-based compliant cross-spring pivots. <em>Journal of Mechanisms and Robotics</em>, 14(3), 031007.</li><li>Mokhtari, M., Varedi-Koulaei, S. M., <strong>Zhu, J.</strong>, &amp; Hao, G. (2022). Topology optimization of compliant mechanisms considering curved beam elements using metaheuristic algorithms. <em>Proc. Inst. Mech. Eng. Part C: J. Mech. Eng. Sci.</em>, 236(13), 7197–7208.</li><li><strong>Zhu, J.</strong>, &amp; Hao, G. (2020). Design and test of a compact compliant gripper using the Scott–Russell mechanism. <em>Archives of Civil and Mechanical Engineering</em>, 20, 1–12.<a class="text-indigo-700 hover:underline" href="https://doi.org/10.1007/s43452-020-00085-3" rel="noopener noreferrer" target="_blank">DOI</a></li><li>Hao, G., &amp; <strong>Zhu, J.</strong> (2019). Design of a monolithic double-slider based compliant gripper with large displacement and anti-buckling ability. <em>Micromachines</em>, 10(10), 665.</li></ul>
+<h3 class="text-2xl font-semibold text-indigo-800 mt-12 mb-4">Accepted Journal Papers</h3><ul class="space-y-4 text-gray-700 leading-relaxed"><li>Liu, B., <strong>Zhu, J.</strong>, Wang, Y., He, X., &amp; Hao, G. (2026). Design and Modeling of a 3-DOF Distributed-Compliance Planar Parallel Manipulator with Enhanced Out-of-Plane Stiffness. <em>Journal of Mechanisms and Robotics</em>. Accepted / in production. <a class="text-indigo-700 hover:underline" href="https://doi.org/10.1002/jmar.70001" rel="noopener noreferrer" target="_blank">DOI</a></li></ul><h3 class="text-2xl font-semibold text-indigo-800 mt-12 mb-4">Conference Papers</h3>
+<ul class="space-y-4 text-left text-gray-700 leading-relaxed">
+<li><strong>Zhu, J.</strong>, Hao, G., Ye, S. (2024, June). Nonlinear modelling of a novel single-translation constraint and centre drift analysis of the resulting spherical joint. In <em>MMT Symposium 2024</em>, Universidade do Minho.</li>
+<li>Song, X., Li, K., Wang, S., Kan, Z., Li, H., <strong>Zhu, J.</strong>, &amp; Hao, G. (2022). Framework design of a digital twin of an XY compliant parallel manipulator based on non-negative matrix factorization. In <em>ASME IDETC/CIE</em>, V002T02A023.</li>
+<li><strong>Zhu, J.</strong>, Hao, G., Liu, T., &amp; Li, H. (2022). Design and nonlinear analysis of an over-constraint-based constant amplification ratio compliant mechanism. In <em>ASME IDETC/CIE</em>, V007T07A005.</li>
+<li><strong>Zhu, J.</strong>, Hao, G., &amp; Tang, H. (2022). Design and modelling of a generic compliant mechanism with bi-stability and static balancing. In <em>IEEE 3M-NANO 2022</em>, 172–177.</li>
+<li><strong>Zhu, J.</strong>, Hao, G., Li, S., Yu, S., &amp; Kong, X. (2021). A mirror-symmetrical XY compliant parallel manipulator with improved performances without increasing the footprint. In <em>ASME IDETC/CIE</em>, V08AT08A012.</li>
+<li>Li, S., Hao, G., Chen, Y., <strong>Zhu, J.</strong>, &amp; Berselli, G. (2021). Nonlinear analysis of a class of inversion-based compliant cross-spring pivots. In <em>ASME IDETC/CIE</em>, V08AT08A011.</li>
+</ul>
+<p class="text-sm text-gray-500 mt-8 text-right italic">Last updated: December 2026</p>
+</section>
+<!-- PROFESSIONAL ACTIVITIES -->
+<section class="page-section pt-32 pb-16 max-w-5xl mx-auto px-6" id="funding"><h2 class="text-4xl font-bold text-indigo-900 text-center mb-6">Research Funding &amp; Scholarships</h2><div class="accent-line"></div><article class="rounded-xl border border-gray-200 p-6 mb-5 shadow-sm"><h3 class="text-xl font-semibold text-indigo-800 mb-2">Research Flourish Together Support Fund — £5,000</h3><p class="text-sm text-gray-500 mb-2">Aston University · 2026</p><p>Research Output Quality Improvement Fund, supporting precision experimental testing capabilities for compliant mechanisms.</p></article><article class="rounded-xl border border-gray-200 p-6 mb-5 shadow-sm"><h3 class="text-xl font-semibold text-indigo-800 mb-2">Research Start-up Funding — £10,000</h3><p class="text-sm text-gray-500 mb-2">Aston University · 2025</p><p>Supporting the establishment of experimental research capabilities in compliant mechanisms and precision engineering.</p></article></section><section class="page-section pt-32 pb-16 max-w-5xl mx-auto px-6" id="people"><h2 class="text-4xl font-bold text-indigo-900 text-center mb-6">Research Supervision</h2><div class="accent-line"></div><article class="rounded-xl border border-gray-200 p-6 mb-5 shadow-sm"><h3 class="text-xl font-semibold text-indigo-800 mb-2">Research supervision</h3><p>Research supervision across MSc and undergraduate engineering projects, including compliant grippers, force sensing and constant-force mechanisms.</p></article><article class="rounded-xl border border-gray-200 p-6 mb-5 shadow-sm"><h3 class="text-xl font-semibold text-indigo-800 mb-2">Prospective researchers</h3><p>Enquiries from prospective PhD, MSc and undergraduate researchers interested in compliant mechanisms, precision robotics and mechanical metamaterials are welcome.</p><p class="mt-3"><a class="text-indigo-700 hover:underline" href="mailto:j.zhu13@aston.ac.uk">Contact Dr. Zhu</a></p></article></section><section class="page-section pt-32 pb-16 max-w-5xl mx-auto px-6" id="activities">
+<h2 class="text-4xl font-bold text-indigo-900 text-center mb-6">Professional Activities</h2>
+<div class="accent-line mb-8"></div>
+<!-- Current Students -->
+
+
+<!-- Editorial Roles -->
+<h3 class="text-2xl font-semibold text-indigo-800 mb-3">Editorial and Reviewing Roles</h3>
+<ul class="list-disc pl-6 text-gray-700 leading-relaxed mb-8">
+<li>Youth Editorial Board Member, <em>Advanced Equipment</em> Journal.</li>
+<li>Peer reviewer for <em>Journal of Mechanical Design</em>, <em>Journal of Mechanisms and Robotics</em>, <em>Mechanism and Machine Theory</em>, and <em>IEEE Robotics and Automation Letters</em>.</li></ul>
+<!-- Conference Organization -->
+<h3 class="text-2xl font-semibold text-indigo-800 mb-3">Conference Organization and Service</h3>
+<ul class="list-disc pl-6 text-gray-700 leading-relaxed mb-8">
+<li>Invited Session Chair, <strong>2026 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM 2026)</strong>, Genova, Italy, 7–10 July 2026.</li>
+<li>2026 Screw Theory Summer School and Conference, Cork, Ireland.</li></ul>
+<!-- Professional Memberships -->
+<h3 class="text-2xl font-semibold text-indigo-800 mb-3">Professional Memberships</h3>
+<ul class="list-disc pl-6 text-gray-700 leading-relaxed">
+<li>Member of the <strong>American Society of Mechanical Engineers (ASME)</strong>.</li>
+<li>Fellow of the Higher Education Academy (FHEA), 2026.</li></ul>
+</section>
+<!-- CONTACT SECTION -->
+<section class="page-section pt-32 pb-16 text-center max-w-4xl mx-auto px-6" id="contact">
+<h2 class="text-4xl font-bold text-indigo-900 mb-6">Contact</h2>
+<div class="accent-line"></div>
+<p class="text-lg text-gray-700 mb-4">Lecturer in Mechanical Engineering, Department of Mechatronics, Biomedical and Design Engineering, School of Engineering and Innovation, Aston University, UK</p>
+<p class="text-gray-700 mb-2">Email: <a class="text-indigo-700 hover:underline" href="mailto:j.zhu13@aston.ac.uk">j.zhu13@aston.ac.uk</a></p>
+<p class="text-gray-700 mb-6">Phone: +44 (0)7350174801 </p>
+<div class="flex flex-wrap justify-center gap-5 text-lg text-indigo-800">
+<a class="hover:text-amber-500" href="https://scholar.google.com/citations?user=tnW-jAoAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Google Scholar</a>
+<a class="hover:text-amber-500" href="https://www.researchgate.net/profile/Jiaxiang-Zhu?ev=hdr_xprf" rel="noopener noreferrer" target="_blank">ResearchGate</a>
+<a class="hover:text-amber-500" href="https://www.linkedin.com/in/jiaxiang-zhu-jz" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+</div>
+</section>
+<!-- FOOTER -->
+<footer>© 2026 Jiaxiang Zhu | FlexureX Lab</footer>
+<!-- JAVASCRIPT -->
+<script>
+const menuBtn = document.getElementById('menu-toggle');
+const navLinks = document.getElementById('nav-links');
+const buttons = [...document.querySelectorAll('.nav-btn')];
+const sections = [...document.querySelectorAll('.page-section')];
+function closeMenu(){navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}
+menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+function showSection(id){if(!sections.some(s=>s.id===id)) id='home';sections.forEach(s=>s.classList.toggle('active',s.id===id));buttons.forEach(b=>{if(b.dataset.target===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});closeMenu();window.scrollTo({top:0,behavior:'instant'});}
+buttons.forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.target;if(location.hash!=='#'+id)location.hash=id;else showSection(id);}));
+window.addEventListener('hashchange',()=>showSection(location.hash.slice(1)));
+window.matchMedia('(min-width:1280px)').addEventListener('change',closeMenu);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+showSection(location.hash.slice(1)||'home');
+</script>
+</body>
+</html>
